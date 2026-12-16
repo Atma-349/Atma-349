@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=18&height=130&section=header&animation=fadeIn" width="100%" alt="" />
+
 <div align="center">
 
 <img src="https://media1.tenor.com/m/8f3IuKXk7V4AAAAC/streaming-for-alex.gif" width="460" alt="anime" />
@@ -116,3 +118,5 @@ goal       : stay consistent, one commit a day
 <em>♡ thanks for stopping by — leave a ⭐ if you like it</em>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=18&height=120&section=footer&animation=fadeIn" width="100%" alt="" />
