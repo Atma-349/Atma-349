@@ -1,104 +1,118 @@
 <div align="center">
 
-<!-- Capsule Render Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=header&text=✦%20Atma%20✦&fontSize=55&fontColor=fff&fontAlignY=65&animation=fadeIn" width="100%"/>
+<img src="https://media1.tenor.com/m/8f3IuKXk7V4AAAAC/streaming-for-alex.gif" width="460" alt="anime" />
 
-<!-- Anime GIF -->
-<img src="https://giffiles.alphacoders.com/359/35973.gif" width="800" alt="aharen"/>
+<h1>Atma ♡</h1>
 
-<br/>
+<a href="https://github.com/Atma-349"><img src="https://readme-typing-svg.demolab.com?font=M+PLUS+Rounded+1c&weight=700&size=24&pause=1600&color=E0709A&center=true&vCenter=true&width=560&lines=hi%2C+i%27m+atma+%E2%99%A1;anime+enjoyer+%F0%9F%8E%8C;programmer+in+progress+%F0%9F%8C%B1;pastel+%26+pixel+lover+%F0%9F%8E%80" width="560" alt="hi, i'm atma" /></a>
 
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Hey+there!+I'm+Atma+%F0%9F%91%8B;Computer+Science+Student+%7C;Programmer+in+Progress+%F0%9F%92%BB;Anime+Enthusiast+%F0%9F%8E%AC+%7C+Gamer+%F0%9F%8E%AE;Music+Lover+%F0%9F%8E%B5+%7C+Keep+Going!+%E2%9C%A8)](https://git.io/typing-svg)
+<em>indonesia 🇮🇩 · he/him · <code>I likes Cup Cakes</code> 🧁</em>
+
+<img src="https://komarev.com/ghpvc/?username=Atma-349&label=profile+views&color=D2698F&style=for-the-badge" alt="profile views" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFB3CD&color=E0C3F5&color=FFB3CD&height=3" width="100%" alt="" />
 
-## 🌸 About Me
+### 🌷 about
+
+<img src="https://media.tenor.com/xd_VB8ZHIT4AAAAi/suisei-wave.gif" width="120" align="right" alt="hi!" />
+
+computer science student, still learning one step at a time. loves anime, games, and music. usually coding with an anime ost in the background🎀
+
+<br clear="right" />
+
+<details open>
+<summary>♡ a little about me</summary>
 
 ```yaml
 name       : Atma
-role       : Computer Science Student learning to become a programmer 💪
+role       : computer science student
 location   : Indonesia 🇮🇩
-hobbies    :
-  - 🎮 Playing video games
-  - 🎵 Playing & listening to music
-  - 🎌 Watching anime (non-negotiable daily activity)
-currently  : Learning step by step, one bug at a time
-fun_fact   : "Debugging is like being the detective in a crime movie
-              where you are also the murderer 🔍"
+likes      : anime · games · music · draw 🍀
+now        : learning web dev & application
+building   : small projects for practice
+goal       : stay consistent, one commit a day
 ```
 
----
+</details>
 
-## ⚔️ Tech Stack & Tools
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFB3CD&color=E0C3F5&color=FFB3CD&height=3" width="100%" alt="" />
+
+### 🌸 anime corner
 
 <div align="center">
 
-### 🖥️ Languages
-<img src="https://skillicons.dev/icons?i=html,css,js,java,cpp,python&theme=dark" />
+<img src="https://img.shields.io/badge/Currently%20Watching-spy%20x%20family-D2698F?style=for-the-badge&labelColor=7A4E63" alt="now watching" />
+<img src="https://img.shields.io/badge/Comfort%20Anime-K--on%20%C2%B7%20bocchi%20the%20rock-A78BC0?style=for-the-badge&labelColor=7A4E63" alt="comfort anime" />
+<img src="https://img.shields.io/badge/Coding%20BGM-lo--fi%20%26%20anime%20ost%20all%20day-E0709A?style=for-the-badge&labelColor=7A4E63" alt="coding bgm" />
 
-### 🛠️ Frameworks & Tools
-<img src="https://skillicons.dev/icons?i=bootstrap,tailwind,apache&theme=dark" />
+<br/><br/>
 
-&nbsp;
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white"/>
+<img src="https://media.tenor.com/8geEI4SBJGgAAAAi/lupa-wuwa-wuwa.gif" width="95" alt="wuwa" />
+<img src="https://media.tenor.com/BTQrs8KFkz8AAAAi/sparxie-lonely-lonely-dance.gif" width="95" alt="dance" />
+<img src="https://media.tenor.com/RDsELWjwar0AAAAm/chiikawa.webp" width="95" alt="chiikawa" />
 
 </div>
 
----
+> 「俺は絶対諦めない」 — *i will never give up* ✧
 
-## 📊 GitHub Stats
+<details>
+<summary>♡ watchlist</summary>
+
+- 🍮 k-on!
+- 🐧 penguin highway
+- 🌙 yuru camp
+- 🎹 your lie in april
+- 🐱 tonari no totoro
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFB3CD&color=E0C3F5&color=FFB3CD&height=3" width="100%" alt="" />
+
+### 🍡 stack
+
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,java,cpp,python,bootstrap,tailwind,apache&theme=dark" alt="html css js java cpp python bootstrap tailwind apache" /></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFB3CD&color=E0C3F5&color=FFB3CD&height=3" width="100%" alt="" />
+
+### 📊 github
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Atma-349&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=818CF8&text_color=CBD5E1" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atma-349&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=CBD5E1" width="41%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Atma-349&show_icons=true&hide_border=true&bg_color=FDF3F7&title_color=D2698F&icon_color=B892D6&text_color=6B5560&border_radius=18&card_width=350" width="350" alt="github stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atma-349&layout=compact&hide_border=true&bg_color=FDF3F7&title_color=D2698F&text_color=6B5560&border_radius=18&card_width=300" width="300" alt="top languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Atma-349&hide_border=true&background=FDF3F7&border_radius=18&stroke=F3D3E2&ring=B892D6&fire=E0709A&currStreakNum=5B4650&sideNums=5B4650&currStreakLabel=D2698F&sideLabels=D2698F&dates=A08A97" width="520" alt="streak" />
 
 </div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFB3CD&color=E0C3F5&color=FFB3CD&height=3" width="100%" alt="" />
+
+### 🎀 little things
+
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Atma-349&theme=tokyonight&hide_border=true&background=0D1117&stroke=C084FC&ring=818CF8&fire=F472B6&currStreakLabel=C084FC)](https://git.io/streak-stats)
+<img src="https://img.shields.io/badge/turtles-most%20chill%20animal-7A4E63?style=for-the-badge&labelColor=D2698F" alt="turtles" />
+<img src="https://img.shields.io/badge/favorite%20color-pastel%20blue-7A4E63?style=for-the-badge&labelColor=A78BC0" alt="pastel pink" />
+<img src="https://img.shields.io/badge/games-for%20the%20story%2C%20not%20the%20rank-7A4E63?style=for-the-badge&labelColor=E0709A" alt="games" />
 
 </div>
 
----
-
-## 🎌 Anime Corner
+<img src="https://capsule-render.vercel.app/api?type=rect&color=FFB3CD&color=E0C3F5&color=FFB3CD&height=3" width="100%" alt="" />
 
 <div align="center">
 
-> *"Ore wa zettai akiramenai!"* — I absolutely will not give up! 🔥
+<img src="https://media.tenor.com/cyORI7kwShQAAAAm/shigure-ui-dance.webp" width="70" alt="dance" />
 
-![](https://img.shields.io/badge/Currently%20Watching-Always%20something%20new%20%F0%9F%8E%AC-C084FC?style=for-the-badge&labelColor=0D1117)
-![](https://img.shields.io/badge/Coding%20BGM-Lo--fi%20%26%20Anime%20OST%20%F0%9F%8E%B5-818CF8?style=for-the-badge&labelColor=0D1117)
-![](https://img.shields.io/badge/Mood-Gamer%20%26%20Weeb%20Mode%20ON%20%F0%9F%8E%AE-F472B6?style=for-the-badge&labelColor=0D1117)
+<br/>
 
-</div>
+<a href="https://github.com/Atma-349"><img src="https://img.shields.io/badge/GitHub-Atma--349-7A4E63?style=for-the-badge&logo=github&logoColor=FFD3E0&labelColor=D2698F" alt="github" /></a> <a href="https://atma-portofolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-visit%20site-7A4E63?style=for-the-badge&logo=vercel&logoColor=FFD3E0&labelColor=A78BC0" alt="portfolio" /></a> <a href="mailto:muhammadimamarsyad@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-7A4E63?style=for-the-badge&logo=gmail&logoColor=FFD3E0&labelColor=E0709A" alt="email" /></a>
 
----
+<br/><br/>
 
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/YOUR_IG_HERE)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/YOUR_FB_HERE)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HERE)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atma-349)
-
-</div>
-
----
-
-<div align="center">
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Atma-349&color=C084FC&style=for-the-badge&label=PROFILE+VIEWS)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-
-*✨ Thanks for stopping by! Don't forget to leave a ⭐ if you like my work ~*
+<em>♡ thanks for stopping by — leave a ⭐ if you like it</em>
 
 </div>
